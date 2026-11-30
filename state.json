@@ -961,6 +961,14 @@
       "last_seen": "2026-11-30",
       "booking_open": false,
       "notified_cinemas": []
+    },
+    "monster-mia": {
+      "title": "Monster Mia",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-11-30",
+      "booking_open": false,
+      "notified_cinemas": []
     }
   },
   "initialized": true
