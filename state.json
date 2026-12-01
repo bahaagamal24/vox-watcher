@@ -969,6 +969,14 @@
       "last_seen": "2026-12-01",
       "booking_open": false,
       "notified_cinemas": []
+    },
+    "travellers-hell-arabic": {
+      "title": "Traveller's Hell",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-01",
+      "booking_open": false,
+      "notified_cinemas": []
     }
   },
   "initialized": true
