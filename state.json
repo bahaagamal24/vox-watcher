@@ -288,15 +288,11 @@
     },
     "violent-night-2": {
       "title": "Violent Night 2",
-      "alerted": true,
-      "cinemas": [
-        "City Centre Alexandria"
-      ],
+      "alerted": false,
+      "cinemas": [],
       "last_seen": "2026-12-02",
-      "booking_open": true,
-      "notified_cinemas": [
-        "City Centre Alexandria"
-      ]
+      "booking_open": false,
+      "notified_cinemas": []
     },
     "avengers-doomsday": {
       "title": "Avengers: Doomsday",
