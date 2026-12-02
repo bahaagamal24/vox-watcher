@@ -750,17 +750,11 @@
     },
     "i-play-rocky": {
       "title": "I Play Rocky",
-      "alerted": true,
-      "cinemas": [
-        "City Centre Almaza",
-        "Mall of Egypt"
-      ],
+      "alerted": false,
+      "cinemas": [],
       "last_seen": "2026-12-02",
-      "booking_open": true,
-      "notified_cinemas": [
-        "City Centre Almaza",
-        "Mall of Egypt"
-      ]
+      "booking_open": false,
+      "notified_cinemas": []
     },
     "belkis-turkish": {
       "title": "Belkis",
