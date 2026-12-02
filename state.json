@@ -918,15 +918,11 @@
     },
     "you-can-see-everything": {
       "title": "You Can See Everything",
-      "alerted": true,
-      "cinemas": [
-        "Mall of Egypt"
-      ],
+      "alerted": false,
+      "cinemas": [],
       "last_seen": "2026-12-02",
-      "notified_cinemas": [
-        "Mall of Egypt"
-      ],
-      "booking_open": true
+      "notified_cinemas": [],
+      "booking_open": false
     },
     "gun-maaster-g9-hindi": {
       "title": "Gun Maaster G9",
