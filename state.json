@@ -288,11 +288,15 @@
     },
     "violent-night-2": {
       "title": "Violent Night 2",
-      "alerted": false,
-      "cinemas": [],
+      "alerted": true,
+      "cinemas": [
+        "City Centre Alexandria"
+      ],
       "last_seen": "2026-12-02",
-      "booking_open": false,
-      "notified_cinemas": []
+      "booking_open": true,
+      "notified_cinemas": [
+        "City Centre Alexandria"
+      ]
     },
     "avengers-doomsday": {
       "title": "Avengers: Doomsday",
@@ -918,13 +922,11 @@
       "title": "You Can See Everything",
       "alerted": true,
       "cinemas": [
-        "City Centre Alexandria",
         "City Centre Almaza",
         "Mall of Egypt"
       ],
       "last_seen": "2026-12-02",
       "notified_cinemas": [
-        "City Centre Alexandria",
         "City Centre Almaza",
         "Mall of Egypt"
       ],
