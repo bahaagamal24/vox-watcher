@@ -746,15 +746,11 @@
     },
     "crypto-arabic": {
       "title": "Crypto",
-      "alerted": true,
-      "cinemas": [
-        "Mall of Egypt"
-      ],
+      "alerted": false,
+      "cinemas": [],
       "last_seen": "2026-12-02",
-      "booking_open": true,
-      "notified_cinemas": [
-        "Mall of Egypt"
-      ]
+      "booking_open": false,
+      "notified_cinemas": []
     },
     "i-play-rocky": {
       "title": "I Play Rocky",
