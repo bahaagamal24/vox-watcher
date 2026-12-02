@@ -288,11 +288,15 @@
     },
     "violent-night-2": {
       "title": "Violent Night 2",
-      "alerted": false,
-      "cinemas": [],
+      "alerted": true,
+      "cinemas": [
+        "Mall of Egypt"
+      ],
       "last_seen": "2026-12-02",
-      "booking_open": false,
-      "notified_cinemas": []
+      "booking_open": true,
+      "notified_cinemas": [
+        "Mall of Egypt"
+      ]
     },
     "avengers-doomsday": {
       "title": "Avengers: Doomsday",
@@ -368,11 +372,15 @@
     },
     "maserati-the-brothers": {
       "title": "Maserati: The Brothers",
-      "alerted": false,
-      "cinemas": [],
+      "alerted": true,
+      "cinemas": [
+        "Mall of Egypt"
+      ],
       "last_seen": "2026-12-02",
-      "booking_open": false,
-      "notified_cinemas": []
+      "booking_open": true,
+      "notified_cinemas": [
+        "Mall of Egypt"
+      ]
     },
     "ebenezer": {
       "title": "Ebenezer",
@@ -882,11 +890,15 @@
     },
     "spider-man-brand-new-brand-new-day": {
       "title": "Spider-Man: (Brand New) Brand New Day",
-      "alerted": false,
-      "cinemas": [],
+      "alerted": true,
+      "cinemas": [
+        "Mall of Egypt"
+      ],
       "last_seen": "2026-12-02",
-      "booking_open": false,
-      "notified_cinemas": []
+      "booking_open": true,
+      "notified_cinemas": [
+        "Mall of Egypt"
+      ]
     },
     "focker-in-law": {
       "title": "Focker In-Law",
@@ -952,11 +964,15 @@
     },
     "travellers-hell-arabic": {
       "title": "Traveller's Hell",
-      "alerted": false,
-      "cinemas": [],
+      "alerted": true,
+      "cinemas": [
+        "Mall of Egypt"
+      ],
       "last_seen": "2026-12-02",
-      "booking_open": false,
-      "notified_cinemas": []
+      "booking_open": true,
+      "notified_cinemas": [
+        "Mall of Egypt"
+      ]
     }
   },
   "initialized": true
