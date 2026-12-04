@@ -786,13 +786,11 @@
       "title": "Spider-Man: (Brand New) Brand New Day",
       "alerted": true,
       "cinemas": [
-        "City Centre Alexandria",
         "Mall of Egypt"
       ],
       "last_seen": "2026-12-04",
       "booking_open": true,
       "notified_cinemas": [
-        "City Centre Alexandria",
         "Mall of Egypt"
       ]
     },
