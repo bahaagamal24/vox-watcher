@@ -885,6 +885,14 @@
       "last_seen": "2026-12-07",
       "booking_open": false,
       "notified_cinemas": []
+    },
+    "moana-arabic": {
+      "title": "Moana",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-07",
+      "booking_open": false,
+      "notified_cinemas": []
     }
   },
   "initialized": true
