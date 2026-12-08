@@ -893,6 +893,22 @@
       "last_seen": "2026-12-08",
       "booking_open": false,
       "notified_cinemas": []
+    },
+    "above-the-below": {
+      "title": "Above the Below",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-08",
+      "booking_open": false,
+      "notified_cinemas": []
+    },
+    "jumbo": {
+      "title": "Jumbo",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-08",
+      "booking_open": false,
+      "notified_cinemas": []
     }
   },
   "initialized": true
