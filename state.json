@@ -901,6 +901,14 @@
       "last_seen": "2026-12-09",
       "booking_open": false,
       "notified_cinemas": []
+    },
+    "grin": {
+      "title": "Grin",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-09",
+      "booking_open": false,
+      "notified_cinemas": []
     }
   },
   "initialized": true
