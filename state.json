@@ -856,15 +856,11 @@
     },
     "travellers-hell-arabic": {
       "title": "Traveller's Hell",
-      "alerted": true,
-      "cinemas": [
-        "Mall of Egypt"
-      ],
+      "alerted": false,
+      "cinemas": [],
       "last_seen": "2026-12-09",
-      "booking_open": true,
-      "notified_cinemas": [
-        "Mall of Egypt"
-      ]
+      "booking_open": false,
+      "notified_cinemas": []
     },
     "the-odyssey-re-release": {
       "title": "The Odyssey (Re-Release)",
