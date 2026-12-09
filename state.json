@@ -666,27 +666,19 @@
     },
     "dune-part-one-re-release": {
       "title": "Dune: Part One",
-      "alerted": true,
-      "cinemas": [
-        "City Centre Alexandria"
-      ],
+      "alerted": false,
+      "cinemas": [],
       "last_seen": "2026-12-09",
-      "booking_open": true,
-      "notified_cinemas": [
-        "City Centre Alexandria"
-      ]
+      "booking_open": false,
+      "notified_cinemas": []
     },
     "dune-part-two-re-release": {
       "title": "Dune: Part Two",
-      "alerted": true,
-      "cinemas": [
-        "City Centre Alexandria"
-      ],
+      "alerted": false,
+      "cinemas": [],
       "last_seen": "2026-12-09",
-      "booking_open": true,
-      "notified_cinemas": [
-        "City Centre Alexandria"
-      ]
+      "booking_open": false,
+      "notified_cinemas": []
     },
     "forgotten-island": {
       "title": "Forgotten Island",
