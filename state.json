@@ -302,15 +302,11 @@
     },
     "maserati-the-brothers": {
       "title": "Maserati: The Brothers",
-      "alerted": true,
-      "cinemas": [
-        "Mall of Egypt"
-      ],
+      "alerted": false,
+      "cinemas": [],
       "last_seen": "2026-12-09",
-      "booking_open": true,
-      "notified_cinemas": [
-        "Mall of Egypt"
-      ]
+      "booking_open": false,
+      "notified_cinemas": []
     },
     "ebenezer": {
       "title": "Ebenezer",
@@ -390,17 +386,11 @@
     },
     "how-to-rob-a-bank": {
       "title": "How to Rob a Bank",
-      "alerted": true,
-      "cinemas": [
-        "City Centre Almaza",
-        "Mall of Egypt"
-      ],
+      "alerted": false,
+      "cinemas": [],
       "last_seen": "2026-12-09",
-      "booking_open": true,
-      "notified_cinemas": [
-        "City Centre Almaza",
-        "Mall of Egypt"
-      ]
+      "booking_open": false,
+      "notified_cinemas": []
     },
     "ciff-2026-a-crime-in-a-quiet-neighborhood-arabic": {
       "title": "CIFF 2026:A Crime in a Quiet Neighborhood",
