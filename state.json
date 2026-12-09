@@ -8,7 +8,7 @@
         "City Centre Almaza",
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "notified_cinemas": [
         "City Centre Alexandria",
         "City Centre Almaza",
@@ -104,7 +104,7 @@
         "City Centre Almaza",
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "notified_cinemas": [
         "City Centre Alexandria",
         "City Centre Almaza",
@@ -120,7 +120,7 @@
         "City Centre Almaza",
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "notified_cinemas": [
         "City Centre Alexandria",
         "City Centre Almaza",
@@ -166,7 +166,7 @@
       "cinemas": [
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "booking_open": true,
       "notified_cinemas": [
         "Mall of Egypt"
@@ -188,7 +188,7 @@
         "City Centre Almaza",
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "booking_open": true,
       "notified_cinemas": [
         "City Centre Alexandria",
@@ -204,7 +204,7 @@
         "City Centre Almaza",
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "booking_open": true,
       "notified_cinemas": [
         "City Centre Alexandria",
@@ -220,7 +220,7 @@
         "City Centre Almaza",
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "booking_open": true,
       "notified_cinemas": [
         "City Centre Alexandria",
@@ -236,7 +236,7 @@
         "City Centre Almaza",
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "booking_open": true,
       "notified_cinemas": [
         "City Centre Alexandria",
@@ -252,7 +252,7 @@
         "City Centre Almaza",
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "notified_cinemas": [
         "City Centre Alexandria",
         "City Centre Almaza",
@@ -264,7 +264,7 @@
       "title": "Jumanji: Open World",
       "alerted": false,
       "cinemas": [],
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "booking_open": false,
       "notified_cinemas": []
     },
@@ -272,7 +272,7 @@
       "title": "Children of Blood and Bone",
       "alerted": false,
       "cinemas": [],
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "booking_open": false,
       "notified_cinemas": []
     },
@@ -280,7 +280,7 @@
       "title": "Narnia: The Magician's Nephew",
       "alerted": false,
       "cinemas": [],
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "booking_open": false,
       "notified_cinemas": []
     },
@@ -288,7 +288,7 @@
       "title": "Day Drinker",
       "alerted": false,
       "cinemas": [],
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "booking_open": false,
       "notified_cinemas": []
     },
@@ -300,7 +300,7 @@
         "City Centre Almaza",
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "notified_cinemas": [
         "City Centre Alexandria",
         "City Centre Almaza",
@@ -315,7 +315,7 @@
         "City Centre Almaza",
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "booking_open": true,
       "notified_cinemas": [
         "City Centre Almaza",
@@ -329,7 +329,7 @@
         "City Centre Almaza",
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "booking_open": true,
       "notified_cinemas": [
         "City Centre Almaza",
@@ -350,7 +350,7 @@
       "cinemas": [
         "City Centre Alexandria"
       ],
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "booking_open": true,
       "notified_cinemas": [
         "City Centre Alexandria"
@@ -384,7 +384,7 @@
       "title": "Mamsous",
       "alerted": false,
       "cinemas": [],
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "booking_open": false,
       "notified_cinemas": []
     },
@@ -411,7 +411,7 @@
         "City Centre Almaza",
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "booking_open": true,
       "notified_cinemas": [
         "City Centre Almaza",
@@ -562,14 +562,6 @@
       "booking_open": false,
       "notified_cinemas": []
     },
-    "ciff-2026-the-mirage-finnish": {
-      "title": "CIFF 2026: The Mirage",
-      "alerted": false,
-      "cinemas": [],
-      "last_seen": "2026-11-09",
-      "booking_open": false,
-      "notified_cinemas": []
-    },
     "ciff-2026-to-the-sun-and-beyond-tunisian-arabic": {
       "title": "CIFF 2026: To the Sun and Beyond",
       "alerted": false,
@@ -662,7 +654,7 @@
       "title": "The Angry Birds Movie 3",
       "alerted": false,
       "cinemas": [],
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "booking_open": false,
       "notified_cinemas": []
     },
@@ -702,7 +694,7 @@
       "title": "Dune: Part One",
       "alerted": false,
       "cinemas": [],
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "booking_open": false,
       "notified_cinemas": []
     },
@@ -710,7 +702,7 @@
       "title": "Dune: Part Two",
       "alerted": false,
       "cinemas": [],
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "booking_open": false,
       "notified_cinemas": []
     },
@@ -746,7 +738,7 @@
         "City Centre Almaza",
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "booking_open": true,
       "notified_cinemas": [
         "City Centre Alexandria",
@@ -782,7 +774,7 @@
       "title": "Dune: Part Three -Preview Screening",
       "alerted": false,
       "cinemas": [],
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "booking_open": false,
       "notified_cinemas": []
     },
@@ -790,7 +782,7 @@
       "title": "The Beekeeper 2",
       "alerted": false,
       "cinemas": [],
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "booking_open": false,
       "notified_cinemas": []
     },
@@ -802,7 +794,7 @@
         "City Centre Almaza",
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "booking_open": true,
       "notified_cinemas": [
         "City Centre Alexandria",
@@ -818,7 +810,7 @@
         "City Centre Almaza",
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "booking_open": true,
       "notified_cinemas": [
         "City Centre Alexandria",
@@ -854,7 +846,7 @@
       "title": "K-Pop: The Debut",
       "alerted": false,
       "cinemas": [],
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "booking_open": false,
       "notified_cinemas": []
     },
@@ -872,7 +864,7 @@
       "cinemas": [
         "Mall of Egypt"
       ],
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "booking_open": true,
       "notified_cinemas": [
         "Mall of Egypt"
@@ -882,7 +874,7 @@
       "title": "The Odyssey (Re-Release)",
       "alerted": false,
       "cinemas": [],
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "booking_open": false,
       "notified_cinemas": []
     },
@@ -898,7 +890,7 @@
       "title": "Above the Below",
       "alerted": false,
       "cinemas": [],
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "booking_open": false,
       "notified_cinemas": []
     },
@@ -906,7 +898,7 @@
       "title": "Jumbo",
       "alerted": false,
       "cinemas": [],
-      "last_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
       "booking_open": false,
       "notified_cinemas": []
     }
