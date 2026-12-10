@@ -668,24 +668,28 @@
       "title": "Dune: Part One",
       "alerted": true,
       "cinemas": [
-        "City Centre Alexandria"
+        "City Centre Alexandria",
+        "Mall of Egypt"
       ],
       "last_seen": "2026-12-10",
       "booking_open": true,
       "notified_cinemas": [
-        "City Centre Alexandria"
+        "City Centre Alexandria",
+        "Mall of Egypt"
       ]
     },
     "dune-part-two-re-release": {
       "title": "Dune: Part Two",
       "alerted": true,
       "cinemas": [
-        "City Centre Alexandria"
+        "City Centre Alexandria",
+        "Mall of Egypt"
       ],
       "last_seen": "2026-12-10",
       "booking_open": true,
       "notified_cinemas": [
-        "City Centre Alexandria"
+        "City Centre Alexandria",
+        "Mall of Egypt"
       ]
     },
     "forgotten-island": {
