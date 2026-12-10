@@ -670,12 +670,16 @@
       "title": "Dune: Part One",
       "alerted": true,
       "cinemas": [
-        "City Centre Alexandria"
+        "City Centre Alexandria",
+        "City Centre Almaza",
+        "Mall of Egypt"
       ],
       "last_seen": "2026-12-10",
       "booking_open": true,
       "notified_cinemas": [
-        "City Centre Alexandria"
+        "City Centre Alexandria",
+        "City Centre Almaza",
+        "Mall of Egypt"
       ]
     },
     "dune-part-two-re-release": {
