@@ -318,11 +318,15 @@
     },
     "ebenezer": {
       "title": "Ebenezer",
-      "alerted": false,
-      "cinemas": [],
-      "last_seen": "2026-12-09",
-      "booking_open": false,
-      "notified_cinemas": []
+      "alerted": true,
+      "cinemas": [
+        "Mall of Egypt"
+      ],
+      "last_seen": "2026-12-10",
+      "booking_open": true,
+      "notified_cinemas": [
+        "Mall of Egypt"
+      ]
     },
     "bts-world-tour-arirang-in-kaohsiung-live-viewin": {
       "title": "BTS WORLD TOUR 'ARIRANG' IN KAOHSIUNG: LIVE VIEWIN",
@@ -888,11 +892,15 @@
     },
     "jumbo": {
       "title": "Jumbo",
-      "alerted": false,
-      "cinemas": [],
-      "last_seen": "2026-12-09",
-      "booking_open": false,
-      "notified_cinemas": []
+      "alerted": true,
+      "cinemas": [
+        "Mall of Egypt"
+      ],
+      "last_seen": "2026-12-10",
+      "booking_open": true,
+      "notified_cinemas": [
+        "Mall of Egypt"
+      ]
     },
     "grin": {
       "title": "Grin",
@@ -908,11 +916,15 @@
     },
     "bury-the-devil": {
       "title": "Bury The Devil",
-      "alerted": false,
-      "cinemas": [],
-      "last_seen": "2026-12-09",
-      "booking_open": false,
-      "notified_cinemas": []
+      "alerted": true,
+      "cinemas": [
+        "Mall of Egypt"
+      ],
+      "last_seen": "2026-12-10",
+      "booking_open": true,
+      "notified_cinemas": [
+        "Mall of Egypt"
+      ]
     },
     "river": {
       "title": "River",
