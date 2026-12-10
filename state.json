@@ -185,14 +185,12 @@
       "alerted": true,
       "cinemas": [
         "City Centre Alexandria",
-        "City Centre Almaza",
         "Mall of Egypt"
       ],
       "last_seen": "2026-12-10",
       "booking_open": true,
       "notified_cinemas": [
         "City Centre Alexandria",
-        "City Centre Almaza",
         "Mall of Egypt"
       ]
     },
@@ -728,11 +726,13 @@
       "title": "Lela Bazit Khalis",
       "alerted": true,
       "cinemas": [
+        "City Centre Alexandria",
         "Mall of Egypt"
       ],
       "last_seen": "2026-12-10",
       "booking_open": true,
       "notified_cinemas": [
+        "City Centre Alexandria",
         "Mall of Egypt"
       ]
     },
