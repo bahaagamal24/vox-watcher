@@ -768,12 +768,14 @@
       "title": "Spider-Man: (Brand New) Brand New Day",
       "alerted": true,
       "cinemas": [
+        "City Centre Alexandria",
         "City Centre Almaza",
         "Mall of Egypt"
       ],
       "last_seen": "2026-12-10",
       "booking_open": true,
       "notified_cinemas": [
+        "City Centre Alexandria",
         "City Centre Almaza",
         "Mall of Egypt"
       ]
@@ -844,12 +846,16 @@
       "title": "The Odyssey (Re-Release)",
       "alerted": true,
       "cinemas": [
-        "City Centre Alexandria"
+        "City Centre Alexandria",
+        "City Centre Almaza",
+        "Mall of Egypt"
       ],
       "last_seen": "2026-12-10",
       "booking_open": true,
       "notified_cinemas": [
-        "City Centre Alexandria"
+        "City Centre Alexandria",
+        "City Centre Almaza",
+        "Mall of Egypt"
       ]
     },
     "moana-arabic": {
@@ -921,6 +927,5 @@
       "notified_cinemas": []
     }
   },
-  "initialized": true,
-  "fail_count": 1
+  "initialized": true
 }
