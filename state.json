@@ -909,6 +909,14 @@
       "last_seen": "2026-12-09",
       "booking_open": false,
       "notified_cinemas": []
+    },
+    "river": {
+      "title": "River",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-10",
+      "booking_open": false,
+      "notified_cinemas": []
     }
   },
   "initialized": true
