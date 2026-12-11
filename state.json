@@ -596,14 +596,12 @@
       "title": "Dune: Part Two",
       "alerted": true,
       "cinemas": [
-        "City Centre Alexandria",
-        "Mall of Egypt"
+        "City Centre Alexandria"
       ],
       "last_seen": "2026-12-11",
       "booking_open": true,
       "notified_cinemas": [
-        "City Centre Alexandria",
-        "Mall of Egypt"
+        "City Centre Alexandria"
       ]
     },
     "forgotten-island": {
