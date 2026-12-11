@@ -158,12 +158,16 @@
       "title": "Hexed",
       "alerted": true,
       "cinemas": [
-        "City Centre Almaza"
+        "City Centre Alexandria",
+        "City Centre Almaza",
+        "Mall of Egypt"
       ],
       "last_seen": "2026-12-11",
       "booking_open": true,
       "notified_cinemas": [
-        "City Centre Almaza"
+        "City Centre Alexandria",
+        "City Centre Almaza",
+        "Mall of Egypt"
       ]
     },
     "violent-night-2": {
@@ -233,14 +237,12 @@
       "alerted": true,
       "cinemas": [
         "City Centre Alexandria",
-        "City Centre Almaza",
-        "Mall of Egypt"
+        "City Centre Almaza"
       ],
       "last_seen": "2026-12-11",
       "notified_cinemas": [
         "City Centre Alexandria",
-        "City Centre Almaza",
-        "Mall of Egypt"
+        "City Centre Almaza"
       ],
       "booking_open": true
     },
@@ -632,13 +634,11 @@
       "title": "Lela Bazit Khalis",
       "alerted": true,
       "cinemas": [
-        "City Centre Almaza",
         "Mall of Egypt"
       ],
       "last_seen": "2026-12-11",
       "booking_open": true,
       "notified_cinemas": [
-        "City Centre Almaza",
         "Mall of Egypt"
       ]
     },
