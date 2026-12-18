@@ -37,6 +37,7 @@ jobs:
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          WATCH_MOVIES: ${{ vars.WATCH_MOVIES }}
           WATCH_CINEMAS: ${{ vars.WATCH_CINEMAS }}
         run: python vox.py ${{ github.event.inputs.mode == 'test' && '--test' || '' }}
 

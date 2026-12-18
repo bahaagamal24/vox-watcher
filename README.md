@@ -8,8 +8,8 @@ booking opens or reopens, or showtimes appear at additional cinemas.
 Use Python 3.12 and install `pip install -r requirements.txt`. Configure
 `TELEGRAM_TOKEN` with your bot token and optionally `TELEGRAM_CHAT_ID` with an
 owner chat ID, in the environment or a local `.env` file. In GitHub Actions,
-set these as repository secrets. `WATCH_CINEMAS` is an optional comma-separated
-cinema filter (a repository variable in Actions).
+set these as repository secrets. Optional `WATCH_MOVIES` and
+`WATCH_CINEMAS` variables set comma-separated defaults in Actions or locally.
 
 Run `python vox.py` for one check, or `python vox.py --test` for a live site and
 Telegram check. Both commands process pending bot subscriptions. The Actions
@@ -35,12 +35,37 @@ The watcher polls Telegram `getUpdates`; the same bot must not have an active
 webhook or another update consumer. Subscription failures are reported in the
 workflow logs without exposing the token.
 
-Subscriber IDs and the Telegram update offset are stored in `subscribers.enc`,
+Subscriber IDs, personal filters and the Telegram update offset are stored in `subscribers.enc`,
 encrypted using a key derived from `TELEGRAM_TOKEN`. Actions commits this file
 alongside movie state so subscriptions survive fresh runners. Keep the same bot
 token across runners. If the token is rotated, remove the old encrypted file and
 ask subscribers to send `/start` again. Never commit `.env` or a plaintext list
 of subscribers.
+
+## Telegram filters
+
+Send `/filters` in your subscribed chat to see your current settings. Commands
+apply to your chat only and take effect on the next watcher run. Each command
+replaces one list. Keywords match any part of a name, ignoring case, so
+`Doomsday` matches `Avengers: Doomsday (Infinity Vision)`.
+
+| Command | Effect |
+| --- | --- |
+| `/filters` | Show the active lists and command examples |
+| `/movies Dune, Doomsday` | Replace the movie list with two keywords |
+| `/cinemas Almaza` | Limit booking alerts to Almaza |
+| `/cinemas Almaza, Mall of Egypt` | Accept either cinema |
+| `/movies all` | Allow every movie at the selected cinemas |
+| `/cinemas all` | Allow every cinema and enable new listing alerts |
+
+With a cinema filter, alerts wait for a matching showtime and include only
+matching cinemas. Changing preferences does not replay old alerts.
+
+The configured owner chat defaults to Dune or Doomsday at Almaza. Other
+subscribers start with all movies and cinemas. Nonempty environment settings
+override these defaults, and each chat's Telegram settings take precedence.
+Sending `/stop` clears the subscriber's preferences. The configured owner
+continues to receive alerts.
 
 ## Tests
 
