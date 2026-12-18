@@ -59,11 +59,13 @@
       "alerted": true,
       "cinemas": [
         "City Centre Alexandria",
+        "City Centre Almaza",
         "Mall of Egypt"
       ],
       "last_seen": "2026-12-18",
       "notified_cinemas": [
         "City Centre Alexandria",
+        "City Centre Almaza",
         "Mall of Egypt"
       ],
       "booking_open": true
@@ -92,14 +94,12 @@
       "title": "Hadoota",
       "alerted": true,
       "cinemas": [
-        "City Centre Alexandria",
-        "City Centre Almaza"
+        "City Centre Alexandria"
       ],
       "last_seen": "2026-12-18",
       "booking_open": true,
       "notified_cinemas": [
-        "City Centre Alexandria",
-        "City Centre Almaza"
+        "City Centre Alexandria"
       ]
     },
     "the-hunger-games-sunrise-on-the-reaping": {
@@ -144,10 +144,14 @@
       "title": "Avengers: Doomsday",
       "alerted": true,
       "cinemas": [
+        "City Centre Alexandria",
+        "City Centre Almaza",
         "Mall of Egypt"
       ],
       "last_seen": "2026-12-18",
       "notified_cinemas": [
+        "City Centre Alexandria",
+        "City Centre Almaza",
         "Mall of Egypt"
       ],
       "booking_open": true
