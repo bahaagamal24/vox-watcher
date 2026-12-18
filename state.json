@@ -230,12 +230,14 @@
       "title": "BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING",
       "alerted": true,
       "cinemas": [
-        "City Centre Alexandria"
+        "City Centre Alexandria",
+        "Mall of Egypt"
       ],
       "last_seen": "2026-12-18",
       "booking_open": true,
       "notified_cinemas": [
-        "City Centre Alexandria"
+        "City Centre Alexandria",
+        "Mall of Egypt"
       ]
     },
     "mamsous-arabic": {
