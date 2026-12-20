@@ -42,12 +42,10 @@
       "title": "Avengers: Doomsday (Infinity Vision)",
       "alerted": true,
       "cinemas": [
-        "City Centre Almaza",
         "Mall of Egypt"
       ],
       "last_seen": "2026-12-20",
       "notified_cinemas": [
-        "City Centre Almaza",
         "Mall of Egypt"
       ],
       "booking_open": true
@@ -120,11 +118,17 @@
     },
     "hexed": {
       "title": "Hexed",
-      "alerted": false,
-      "cinemas": [],
+      "alerted": true,
+      "cinemas": [
+        "City Centre Almaza",
+        "Mall of Egypt"
+      ],
       "last_seen": "2026-12-20",
-      "booking_open": false,
-      "notified_cinemas": []
+      "booking_open": true,
+      "notified_cinemas": [
+        "City Centre Almaza",
+        "Mall of Egypt"
+      ]
     },
     "violent-night-2": {
       "title": "Violent Night 2",
