@@ -517,6 +517,14 @@
       "last_seen": "2026-12-16",
       "booking_open": false,
       "notified_cinemas": []
+    },
+    "the-angry-birds-movie-3-arabic": {
+      "title": "The Angry Birds Movie 3",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-21",
+      "booking_open": false,
+      "notified_cinemas": []
     }
   },
   "initialized": true
