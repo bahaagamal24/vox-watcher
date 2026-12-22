@@ -533,6 +533,14 @@
       "last_seen": "2026-12-22",
       "booking_open": false,
       "notified_cinemas": []
+    },
+    "king-hindi": {
+      "title": "King",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-22",
+      "booking_open": false,
+      "notified_cinemas": []
     }
   },
   "initialized": true
