@@ -525,6 +525,14 @@
       "last_seen": "2026-12-22",
       "booking_open": false,
       "notified_cinemas": []
+    },
+    "al-deif-11-arabic": {
+      "title": "Al Deif 11",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-22",
+      "booking_open": false,
+      "notified_cinemas": []
     }
   },
   "initialized": true
