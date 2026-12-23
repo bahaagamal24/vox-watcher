@@ -541,6 +541,14 @@
       "last_seen": "2026-12-23",
       "booking_open": false,
       "notified_cinemas": []
+    },
+    "a-mouse-hunt-for-christmas": {
+      "title": "A Mouse Hunt For Christmas",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-23",
+      "booking_open": false,
+      "notified_cinemas": []
     }
   },
   "initialized": true
