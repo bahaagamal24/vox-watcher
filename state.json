@@ -266,11 +266,15 @@
     },
     "the-angry-birds-movie-3": {
       "title": "The Angry Birds Movie 3",
-      "alerted": false,
-      "cinemas": [],
+      "alerted": true,
+      "cinemas": [
+        "City Centre Almaza"
+      ],
       "last_seen": "2026-12-23",
-      "booking_open": false,
-      "notified_cinemas": []
+      "booking_open": true,
+      "notified_cinemas": [
+        "City Centre Almaza"
+      ]
     },
     "crypto-arabic": {
       "title": "Crypto",
@@ -522,11 +526,15 @@
     },
     "the-angry-birds-movie-3-arabic": {
       "title": "The Angry Birds Movie 3",
-      "alerted": false,
-      "cinemas": [],
+      "alerted": true,
+      "cinemas": [
+        "City Centre Almaza"
+      ],
       "last_seen": "2026-12-23",
-      "booking_open": false,
-      "notified_cinemas": []
+      "booking_open": true,
+      "notified_cinemas": [
+        "City Centre Almaza"
+      ]
     },
     "al-deif-11-arabic": {
       "title": "Al Deif 11",
