@@ -162,11 +162,15 @@
     },
     "jumanji-open-world": {
       "title": "Jumanji: Open World",
-      "alerted": false,
-      "cinemas": [],
+      "alerted": true,
+      "cinemas": [
+        "City Centre Almaza"
+      ],
       "last_seen": "2026-12-23",
-      "booking_open": false,
-      "notified_cinemas": []
+      "booking_open": true,
+      "notified_cinemas": [
+        "City Centre Almaza"
+      ]
     },
     "children-of-blood-and-bone": {
       "title": "Children of Blood and Bone",
