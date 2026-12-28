@@ -220,11 +220,15 @@
     },
     "mamsous-arabic": {
       "title": "Mamsous",
-      "alerted": false,
-      "cinemas": [],
+      "alerted": true,
+      "cinemas": [
+        "City Centre Almaza"
+      ],
       "last_seen": "2026-12-28",
-      "booking_open": false,
-      "notified_cinemas": []
+      "booking_open": true,
+      "notified_cinemas": [
+        "City Centre Almaza"
+      ]
     },
     "the-cat-in-the-hat-arabic": {
       "title": "The Cat In The Hat",
