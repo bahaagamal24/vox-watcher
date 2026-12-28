@@ -537,6 +537,14 @@
       "last_seen": "2026-12-23",
       "booking_open": false,
       "notified_cinemas": []
+    },
+    "pendulum": {
+      "title": "Pendulum",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-28",
+      "booking_open": false,
+      "notified_cinemas": []
     }
   },
   "initialized": true
