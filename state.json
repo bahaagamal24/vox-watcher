@@ -174,12 +174,14 @@
     },
     "matloub-3a2eleyain-arabic": {
       "title": "Matloub 3a2eleyain",
-      "alerted": false,
+      "alerted": true,
       "cinemas": [
         "Mall of Egypt"
       ],
       "last_seen": "2026-12-30",
-      "notified_cinemas": [],
+      "notified_cinemas": [
+        "Mall of Egypt"
+      ],
       "booking_open": true
     },
     "maserati-the-brothers": {
@@ -539,6 +541,5 @@
       ]
     }
   },
-  "initialized": true,
-  "fail_count": 1
+  "initialized": true
 }
