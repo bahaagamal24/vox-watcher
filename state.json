@@ -486,17 +486,11 @@
     },
     "al-deif-11-arabic": {
       "title": "Al Deif 11",
-      "alerted": true,
-      "cinemas": [
-        "City Centre Almaza",
-        "Mall of Egypt"
-      ],
+      "alerted": false,
+      "cinemas": [],
       "last_seen": "2026-12-30",
-      "booking_open": true,
-      "notified_cinemas": [
-        "City Centre Almaza",
-        "Mall of Egypt"
-      ]
+      "booking_open": false,
+      "notified_cinemas": []
     },
     "king-hindi": {
       "title": "King",
@@ -545,6 +539,5 @@
       "notified_cinemas": []
     }
   },
-  "initialized": true,
-  "fail_count": 1
+  "initialized": true
 }
