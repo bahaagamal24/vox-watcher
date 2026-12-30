@@ -518,11 +518,15 @@
     },
     "a-mouse-hunt-for-christmas": {
       "title": "A Mouse Hunt For Christmas",
-      "alerted": false,
-      "cinemas": [],
+      "alerted": true,
+      "cinemas": [
+        "Mall of Egypt"
+      ],
       "last_seen": "2026-12-30",
-      "booking_open": false,
-      "notified_cinemas": []
+      "booking_open": true,
+      "notified_cinemas": [
+        "Mall of Egypt"
+      ]
     },
     "artificial-preview-screening": {
       "title": "Artificial: Preview Screening",
