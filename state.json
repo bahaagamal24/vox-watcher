@@ -370,7 +370,7 @@
       "title": "Monster Mia",
       "alerted": false,
       "cinemas": [],
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-30",
       "booking_open": false,
       "notified_cinemas": []
     },
@@ -532,6 +532,14 @@
     },
     "pendulum": {
       "title": "Pendulum",
+      "alerted": false,
+      "cinemas": [],
+      "last_seen": "2026-12-30",
+      "booking_open": false,
+      "notified_cinemas": []
+    },
+    "scorpion": {
+      "title": "Scorpion",
       "alerted": false,
       "cinemas": [],
       "last_seen": "2026-12-30",
