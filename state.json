@@ -470,17 +470,11 @@
     },
     "the-angry-birds-movie-3-arabic": {
       "title": "The Angry Birds Movie 3",
-      "alerted": true,
-      "cinemas": [
-        "City Centre Almaza",
-        "Mall of Egypt"
-      ],
+      "alerted": false,
+      "cinemas": [],
       "last_seen": "2026-12-30",
-      "booking_open": true,
-      "notified_cinemas": [
-        "City Centre Almaza",
-        "Mall of Egypt"
-      ]
+      "booking_open": false,
+      "notified_cinemas": []
     },
     "al-deif-11-arabic": {
       "title": "Al Deif 11",
